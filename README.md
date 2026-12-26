@@ -1,1 +1,0 @@
-# Moromstudio-photography
